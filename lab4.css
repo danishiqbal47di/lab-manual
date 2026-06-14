@@ -1,0 +1,28 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.external-heading {
+    color: purple;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.external-paragraph {
+    color: darkblue;
+    font-size: 16px;
+    font-style: italic;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
